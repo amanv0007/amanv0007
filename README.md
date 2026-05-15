@@ -4,7 +4,7 @@
 
 ### Industry-Focused Engineer • Developer • AI Systems • Industry 4.0
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Industrial+Software+Engineer;PLC+%26+Automation+Developer;Building+AI+Driven+Industry+4.0+Systems;Manufacturing+Workflow+Architect;Flask+%7C+Python+%7C+Industrial+Infrastructure" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=Building+Intelligent+Systems+For+Industry;Engineering+AI+Driven+Industry+4.0+Ecosystems;Software+%2B+Infrastructure+%2B+Manufacturing+%2B+Operations;Industry-Focused+Engineer+%26+Developer;Designing+Future-Ready+Operational+Systems" alt="Typing SVG" />
 
 <br>
 
@@ -20,84 +20,106 @@
 
 ```yaml
 Name: Amandeep Vishwakarma
-Role: Industry-Focused Engineer & Developer
-Focus: AI + Industry 4.0 + Manufacturing Systems
-Location: India
 
-Current Mission:
-  - Building AI-driven industrial ecosystems
-  - Connecting software with manufacturing operations
-  - Developing intelligent automation systems
-  - Creating scalable industrial software architectures
-  - Designing future-ready Industry 4.0 workflows
+Role:
+  - Industry-Focused Engineer
+  - Developer
+  - Systems Builder
+
+Focus:
+  - AI-Driven Industry 4.0 Systems
+  - Industrial Software Ecosystems
+  - Intelligent Operational Systems
+  - Manufacturing Workflows
+  - Infrastructure & Automation
+
+Mission:
+  Building intelligent systems that connect:
+  AI + Engineering + Manufacturing + Infrastructure + Operations
 ```
 
-I build industry-focused systems that connect:
+I build systems focused on solving real industrial and operational problems.
 
-> Software Engineering + Automation + AI + Manufacturing + Infrastructure
+My interests sit at the intersection of:
 
-Most developers build software.
+* Software Engineering
+* AI Systems
+* Manufacturing
+* Operational Workflows
+* Industrial Infrastructure
+* Intelligent Automation
+* Industry 4.0 Ecosystems
 
-I want to build intelligent systems that solve real industrial and operational problems.
+Most software stays inside screens.
+
+I want to build systems that directly impact:
+
+* Operations
+* Manufacturing
+* Industrial workflows
+* Infrastructure
+* Engineering systems
+* Real-world productivity
 
 ---
 
-# 🚀 What I Build
+# 🚀 Domains
 
 <table>
 <tr>
 <td width="50%">
 
-## 🏭 Industrial Engineering Systems
+## 🏭 Industrial Systems
 
-* Industrial Workflow Systems
-* Manufacturing Operations
-* Automation Architectures
-* Production Engineering
-* Machine Logic Systems
-* Operational Engineering
-* Industrial System Design
+* Manufacturing Workflows
+* Industrial Operations
+* Process Engineering
+* Operational Systems
+* Production Logic
+* Engineering Workflows
+* Industrial Infrastructure
 
 </td>
 <td width="50%">
 
 ## 💻 Software Engineering
 
-* Flask Web Applications
-* Python Automation Systems
-* Industrial Dashboards
-* Role-Based Systems
-* DOCX/PDF Automation
-* Database Architectures
-* REST-Based Platforms
+* Flask Applications
+* Python Systems
+* Automation Platforms
+* REST Architectures
+* Database Systems
+* Authentication Systems
+* Document Automation
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
 ## 🧠 AI + Industry 4.0
 
-* AI Industrial Ecosystems
-* Smart Manufacturing Systems
-* Intelligent Production Workflows
-* Predictive Industrial Systems
-* Industrial Intelligence Layers
-* Operational Data Systems
-* AI-assisted Automation
+* Intelligent Industrial Systems
+* AI-Driven Operations
+* Smart Manufacturing
+* Predictive Systems
+* Operational Intelligence
+* AI Ecosystem Design
+* Intelligent Workflows
 
 </td>
 <td width="50%">
 
-## ⚙️ Infrastructure Systems
+## ⚙️ Infrastructure
 
-* Raspberry Pi Servers
+* Raspberry Pi Infrastructure
 * RAID Storage Systems
-* Cloudflare Tunnel Setup
-* SMB & WebDAV Systems
-* Remote Industrial Access
+* Cloudflare Tunnel
+* SMB & WebDAV
+* Linux Systems
+* Remote Access Systems
 * Backup Architectures
-* Linux Infrastructure
 
 </td>
 </tr>
@@ -113,20 +135,20 @@ I want to build intelligent systems that solve real industrial and operational p
 
 </div>
 
-I am working toward creating systems where:
+I am working toward systems where:
 
-* Machines communicate intelligently
-* Production workflows become data-driven
-* AI assists operational decision-making
-* Industrial systems become predictive
-* Infrastructure becomes self-aware
-* Automation evolves beyond static logic
+* AI assists industrial operations
+* Manufacturing becomes data-driven
+* Operational systems become intelligent
+* Infrastructure becomes connected
+* Workflows become predictive
+* Engineering systems evolve beyond static logic
 
-The long-term goal is to help build:
+The long-term direction is building:
 
-> AI + Automation + Manufacturing + Operational Intelligence
+> AI + Engineering + Manufacturing + Infrastructure + Operational Intelligence
 
-into one connected Industry 4.0 ecosystem.
+into scalable Industry 4.0 ecosystems.
 
 ---
 
@@ -148,59 +170,110 @@ into one connected Industry 4.0 ecosystem.
 
 # 🔥 Featured Projects
 
-## 🏭 Industrial Quotation Generator Platform
+## 🏭 Industrial Quotation Platform
 
-A complete industrial quotation automation ecosystem built for manufacturing workflows.
+Industrial quotation and workflow automation ecosystem designed for manufacturing operations.
 
-### Core Features
+### Features
 
 * Dynamic DOCX generation
-* Automated PDF conversion
-* Smart placeholder engine
-* User authentication & roles
+* PDF automation
+* Smart placeholder systems
+* Role-based architecture
 * Backup & restore systems
-* Multi-template architecture
-* Tailwind modern UI
-* Client/company management
-* Web-based quotation workflow
-* Industrial document automation
+* Multi-template workflows
+* Web-based management
+* Industrial document workflows
 
 ### Stack
 
 ```txt
-Flask • Python • SQLite • Tailwind CSS • DOCX Engine • PDF Automation
+Flask • Python • SQLite • Tailwind CSS • DOCX Automation
 ```
 
 ---
 
-## 🖥️ Raspberry Pi Industrial Server Infrastructure
+## 🖥️ Industrial Infrastructure Lab
 
-Advanced remote-access and industrial storage ecosystem.
+Infrastructure ecosystem focused on remote access and operational systems.
 
 ### Includes
 
-* RAID SSD Configuration
-* SMB File Sharing
+* Raspberry Pi Systems
+* RAID Configurations
+* SMB File Servers
 * WebDAV Systems
-* FileBrowser Deployment
 * Cloudflare Tunnel Access
-* Static IP Infrastructure
-* Backup & Recovery Systems
+* Remote Infrastructure
+* Backup Systems
 
 ---
 
-## ⚡ Industrial Systems & Engineering Projects
+## ⚡ Intelligent Operational Systems
 
-Real-world automation logic and industrial machine workflow development.
+Engineering systems focused on operations, manufacturing workflows, and intelligent industrial architectures.
 
-### Focus Areas
+### Areas
 
-* Industrial Workflow Engineering
-* Machine System Design
-* Manufacturing Logic
-* Process Optimization
-* Operational System Planning
+* Operational Workflows
+* Manufacturing Systems
+* Intelligent Automation
 * Engineering Infrastructure
+* System Architecture
+* Industrial Intelligence
+
+---
+
+# 🌍 Contribution Philosophy
+
+I believe meaningful contributions are not just about increasing commit counts.
+
+My contributions are part of a larger long-term direction focused on:
+
+* AI ecosystems
+* ML engineering systems
+* Open-source infrastructure
+* Intelligent operational platforms
+* Industry 4.0 architectures
+* Engineering-oriented software systems
+
+I actively explore and contribute toward technologies related to:
+
+* Artificial Intelligence
+* Machine Learning
+* Intelligent Systems
+* Infrastructure Engineering
+* Operational Architectures
+* Scalable Software Ecosystems
+* Future industrial technologies
+
+Many of my contributions and explorations are intentionally aligned toward understanding how:
+
+> AI + Engineering + Infrastructure + Industrial Operations
+
+can evolve into intelligent connected ecosystems.
+
+I am especially interested in:
+
+* Real-world AI applications
+* Industrial intelligence systems
+* Operational data ecosystems
+* Intelligent workflow architectures
+* AI-assisted engineering systems
+* Manufacturing intelligence
+* Predictive operational systems
+
+For me, contributions are not only about code.
+
+They are also about:
+
+* learning systems deeply
+* understanding architectures
+* studying engineering patterns
+* exploring scalable ecosystems
+* building future-ready technical thinking
+
+The long-term goal is to contribute toward technologies that create practical real-world impact across engineering and industrial domains.
 
 ---
 
@@ -221,13 +294,13 @@ Real-world automation logic and industrial machine workflow development.
 # 🎯 Current Focus
 
 ```txt
-→ AI-driven industrial ecosystems
-→ Manufacturing workflow intelligence
-→ Smart automation systems
-→ Industrial software architecture
-→ Intelligent operational systems
-→ Industry 4.0 infrastructure
-→ Scalable engineering platforms
+→ AI-Driven Industry 4.0 Systems
+→ Intelligent Operational Ecosystems
+→ Manufacturing Workflow Systems
+→ Infrastructure Engineering
+→ Scalable Engineering Platforms
+→ Industrial Intelligence
+→ Future-Ready Engineering Architectures
 ```
 
 ---
@@ -256,23 +329,23 @@ Real-world automation logic and industrial machine workflow development.
 
 > The future belongs to engineers who can combine:
 >
-> AI + Engineering + Manufacturing + Infrastructure + Operational Intelligence
+> AI + Engineering + Manufacturing + Infrastructure + Operations
 
-Most software stays inside screens.
+Technology becomes truly powerful when it solves operational reality.
 
-I want to build systems that directly impact:
+I am interested in building systems that improve:
 
-* Machines
-* Manufacturing
-* Production
-* Industrial workflows
+* Industrial efficiency
 * Operational intelligence
-* Real-world engineering systems
+* Engineering workflows
+* Manufacturing productivity
+* Infrastructure reliability
+* Human-machine collaboration
 
 ---
 
 <div align="center">
 
-## 🚀 Building Intelligent Systems For The Future Of Industry
+## 🚀 Engineering The Future Of Intelligent Industry
 
 </div>
